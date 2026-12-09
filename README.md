@@ -53,8 +53,3 @@ Requisitos: Java 17 e Maven (ou use a sua IDE).
 
 Gêneros aceitos: `FICCAO`, `TECNICO`, `INFANTIL`, `BIOGRAFIA`.
 
-## Regras do exercício
-
-- Refatore em passos pequenos e faça um commit por passo.
-- Antes de cada refatoração, garanta que o comportamento atual está coberto por teste (ou ao menos testado manualmente).
-- Se encontrar um comportamento que contradiz as regras de negócio acima, corrija e registre no commit.
