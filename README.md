@@ -2,8 +2,6 @@
 
 API REST em Java para uma biblioteca comunitária: cadastro de bibliotecas, livros e leitores, e solicitação de empréstimos com aprovação/reprovação.
 
-O projeto **funciona**, mas foi escrito sem cuidado com Clean Code, SOLID e boas práticas. O objetivo é refatorá-lo aos poucos, sem mudar o comportamento esperado.
-
 ## Funcionalidades
 
 - [x] Cadastro de bibliotecas
@@ -13,15 +11,13 @@ O projeto **funciona**, mas foi escrito sem cuidado com Clean Code, SOLID e boas
 - [x] Solicitação de empréstimo
 - [x] Aprovação/reprovação de empréstimo (com envio de e-mail)
 
-## Regras de negócio esperadas
+## Regras de negócio ##
 
 1. Um livro já emprestado não pode ser solicitado.
 2. Um leitor só pode ter uma solicitação aguardando avaliação por vez.
 3. Um livro só pode ter uma solicitação aguardando avaliação por vez.
 4. Um leitor pode ter no máximo 3 empréstimos aprovados.
 5. Nome, telefone e e-mail de biblioteca não podem se repetir; telefone e e-mail de leitor também não.
-
-Teste a API e compare o comportamento real com estas regras.
 
 ## Como rodar
 
